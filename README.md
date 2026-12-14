@@ -1,23 +1,20 @@
-# Semiconductor Quest
+# Semiconductor Quest — Complete Website
 
-A static, browser-based semiconductor engineering learning application. Designed for GitHub Pages.
+A single integrated, browser-based learning platform for semiconductor engineering.
 
-## Features in this starter release
-
-- Seven learning domains; standalone characterization/reliability/data-analysis domain excluded.
-- RRAM research laboratory excluded.
-- Simple intuition + technical explanation in each starter lesson.
-- Four difficulty settings.
-- MathJax-rendered equations with symbol/unit tables and assumptions.
-- Lesson navigation, previous/next controls and lesson completion.
-- Equation library with search and domain filter.
-- Knowledge checks with feedback.
-- Recall cards.
-- Browser-local progress saving using `localStorage`.
+## Features
+- Seven learning domains (electrostatics; solid-state physics; semiconductor physics and devices; electrical/analog electronics; fabrication/VLSI; memory; engineering/interview preparation).
+- Structured lessons with simple and technical explanations.
+- Equation library with 100+ curated equation records, meanings, symbols, assumptions, engineering uses and parameter intuition.
+- Puzzle arcade: drag-and-drop/tap-to-place equation builder, equation identification, equation detective, symbol matching and derivation-order practice.
+- Numerical problem missions with hints and worked answers.
+- Interactive model graph laboratory (Fermi–Dirac, DOS, MOSFET output, diode I–V, RC transient and subthreshold swing).
+- Active recall and spaced review queue.
+- Interview practice for Micron, Applied Materials and Lam Research.
+- Local browser progress storage; no account or backend required.
 
 ## Run locally
-
-Open `index.html` in a modern browser. For a local development server, run:
+Open `index.html` in a modern browser. For best results, run a local static server:
 
 ```bash
 python -m http.server 8000
@@ -26,18 +23,14 @@ python -m http.server 8000
 Then visit `http://localhost:8000`.
 
 ## Publish with GitHub Pages
+1. Create a public repository named `semiconductor-quest`.
+2. Upload `index.html`, `styles.css`, `app.js`, and `content.json` to the repository root.
+3. Open Settings → Pages.
+4. Choose Deploy from a branch, select `main` and `/(root)`, then Save.
 
-1. Create a GitHub repository, for example `semiconductor-quest`.
-2. Upload `index.html`, `styles.css`, `app.js`, and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for the deployment. GitHub will show the published website URL in the Pages section.
-
-## Notes
-
-- MathJax and Google Fonts are loaded from public CDNs, so an internet connection is required for equation rendering and font styling.
-- Learning progress is stored in the current browser on the current device. It does not synchronize across browsers or devices.
-- The included lessons are a starter knowledge base, not an exhaustive textbook. Add and review content carefully as the course expands.
-- The four difficulty levels currently change the displayed lesson level and challenge framing. More differentiated problem sets will be added in later releases.
-- No account system or backend is required for this static release.
+## Notes and scientific scope
+- Equations are curated teaching models, not universal models for every geometry or material. Each card states assumptions and limitations; always verify conventions before using equations in research or design.
+- MathJax is loaded from a CDN, so internet access is needed for typeset equations. A readable plain-text fallback remains if the CDN is unavailable.
+- Progress is saved in the current browser using localStorage. It does not synchronize between devices. Clearing browser data may erase progress.
+- The graph laboratory uses illustrative idealized models for intuition; it is not TCAD or a calibrated compact-model simulator.
+- The equation builder supports mouse drag-and-drop and tap-to-place for touch screens.
